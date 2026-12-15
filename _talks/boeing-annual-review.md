@@ -4,7 +4,7 @@ collection: talks
 type: "Talk"
 permalink: /talks/boeing-annual-review-2025
 venue: "Lurie Engineering Building, University of Michigan"
-slidesurl: 'http://shreyasb032.github.io/files/boeing-annual-report-2025.pdf'
+slidesurl: 'https://shreyasb032.github.io/files/boeing-annual-report-2025.pdf'
 date: 2025-04-09
 location: "Ann Arbor, MI"
 ---

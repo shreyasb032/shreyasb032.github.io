@@ -4,7 +4,7 @@ collection: talks
 type: "Talk"
 permalink: /talks/state-dependent-rewards-ICHMS
 venue: "IEEE International Conference on Human-Machine Systems 2025"
-slidesurl: 'http://shreyasb032.github.io/files/state-dependent-rewards-ICHMS-slides.pdf'
+slidesurl: 'https://shreyasb032.github.io/files/state-dependent-rewards-ICHMS-slides.pdf'
 date: 2025-05-26
 location: "Abu Dhabi, UAE"
 ---

@@ -4,4 +4,12 @@ excerpt: "The goal of this study is to perform a solution space analysis for the
 collection: projects
 ---
 
-Coming soon...
+# Feedback Linearization Based Trajectory Planning for a Planar Two-Link Bipedal Walking Robot
+
+In this undergraduate thesis project at the **Indian Institute of Technology, Bombay** (supervised by Prof. Vivek Sangwan), we analyzed the solution space for bipedal trajectory planning using feedback linearization.
+
+<img src='/images/btp.png'>
+
+Feedback linearization transforms the nonlinear hybrid dynamics of a planar two-link walker into a tractable linear differential equation, enabling us to generate energy-minimizing walking trajectories and build the simulation framework for further gait analysis.
+
+- [Download Report (PDF)](/files/feedback-linearization-bipedal-walking.pdf)

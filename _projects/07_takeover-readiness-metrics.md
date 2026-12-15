@@ -4,4 +4,12 @@ excerpt: "I worked as a software developer for this project, helping the lead Ph
 collection: projects
 ---
 
-Coming soon...
+# Estimating Driver Takeover Readiness in Conditionally Automated Driving
+
+I worked as a software developer on this project, building real-time sensor fusion and physiological metric computation pipelines using Python and the Robot Operating System (ROS).
+
+<img src='/images/takeover.png'>
+
+The system integrates data streams from iMotions (Galvanic Skin Response sensor, Tobii eye-tracker, and heart-rate sensor) over UDP into a ROS node, computes eye-tracking and physiological metrics for both offline training and online inference, and streams features to a machine learning server to predict driver readiness to take over vehicle control in real time.
+
+- [Download Technical Summary (PDF)](/files/takeover-readiness-metrics.pdf)

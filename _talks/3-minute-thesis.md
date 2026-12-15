@@ -4,7 +4,7 @@ collection: talks
 type: "Talk"
 permalink: /talks/3-minute-thesis
 venue: "Engineering Student Government's 3-minute Thesis Competition, University of Michigan"
-slidesurl: 'http://shreyasb032.github.io/files/3-minute-thesis-slides.pdf'
+slidesurl: 'https://shreyasb032.github.io/files/3-minute-thesis-slides.pdf'
 date: 2024-04-23
 location: "Ann Arbor, MI"
 ---

@@ -13,3 +13,4 @@ package-lock.json
 
 vendor/
 .bundle/
+.sass-cache/

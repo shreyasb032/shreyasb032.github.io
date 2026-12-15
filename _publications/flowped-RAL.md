@@ -1,0 +1,13 @@
+---
+title: "FlowPed: Proprioceptive State Fusion and Efficient Diffusion for Pedestrian Trajectory Prediction in Manufacturing Plants"
+collection: publications
+category: manuscripts
+permalink: /publication/flowped-RAL
+excerpt: "Autonomous Guided Vehicles (AGVs) must anticipate human movement to operate safely in manufacturing plants. Unlike outdoor crowd settings, shop floors offer rich, reliable environmental priors (CAD/HD maps, stations, sidewalks, flow rules), but little shareable trajectory data and tight latency budgets. We present FlowPed, a trajectory forecasting framework tailored to this regime..."
+date: 2026-06-08
+venue: 'IEEE Robotics and Automation Letters'
+paperurl: 'https://shreyasb032.github.io/files/flowped-RAL.pdf'
+citation: 'S. Yang, S. Bhat, D. W. Han, A. Salour, T. Stroup, R. Barakat, P. Pridham, Y. Liu, and X. J. Yang, "FlowPed: Proprioceptive State Fusion and Efficient Diffusion for Pedestrian Trajectory Prediction in Manufacturing Plants," in IEEE Robotics and Automation Letters, vol. 11, no. 7, pp. 8888-8895, July 2026, doi: 10.1109/LRA.2026.3701124.'
+---
+
+Autonomous Guided Vehicles (AGVs) must anticipate human movement to operate safely in manufacturing plants. Unlike outdoor crowd settings, shop floors offer rich, reliable environmental priors (CAD/HD maps, stations, sidewalks, flow rules), but little shareable trajectory data and tight latency budgets. We present FlowPed, a trajectory forecasting framework tailored to this regime. FlowPed (i) fuses training-time privileged plant signals, including finite-automaton (FAM) motion states and geometry-aware features to stabilize learning under data scarcity; (ii) abstracts behavior via a VQ-VAE that discovers discrete latent "actions" and augments a gated residual + Transformer encoder to form a compact condition vector; and (iii) generates futures with an Elucidated Diffusion Model (EDM) implemented as a Diffusion Transformer (DiT) with few-step Karras sampling for real-time inference. We pretrained on public pedestrian repositories using only generic kinematics and fine-tuned on a VR shop-floor dataset (30 participants; 10 hours) instrumented with worker pose/gaze and AGV state. In ablations, FlowPed achieved 2.5x faster inference than a 5-step flow-matching baseline on AGV-class hardware (0.022 s vs. 0.056 s per forecast on an RTX A2000) while maintaining or improving accuracy. Pre-training yielded consistent gains across decoder variants, demonstrating that combining plant priors, discrete latent actions, and few-step diffusion enables accurate, low-latency pedestrian prediction for embedded AGV stacks.

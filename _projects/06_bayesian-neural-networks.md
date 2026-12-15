@@ -4,4 +4,12 @@ excerpt: "In this project, we implemented a Bayesian Neural Network (BNN) using 
 collection: projects
 ---
 
-Coming soon...
+# Weight Uncertainty in Neural Networks
+
+For the **IOE 691 (Bayesian Data Science)** course project, we studied and replicated the methodology from *Weight Uncertainty in Neural Networks* (Bayes by Backprop) using Python and PyTorch.
+
+<img src='/images/weight-uncertainty-neural-networks.png'>
+
+Unlike standard neural networks with deterministic point weights, Bayesian Neural Networks learn probability distributions over network weights via variational inference, allowing the model to represent epistemic uncertainty alongside predictions.
+
+- [Download Presentation (PDF)](/files/weight-uncertainty-in-neural-networks.pdf)

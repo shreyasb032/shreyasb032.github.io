@@ -6,8 +6,8 @@ permalink: /publication/identifying-worker-motion-ROMAN
 excerpt: "Autonomous Guided Vehicles (AGVs) are becoming increasingly common in industrial environments to transport heavy equipment around warehouses. Within the idea of Industry 5.0, these AGVs are expected to work alongside humans in the same shared workspace. To enable smooth and trustworthy interaction between workers and AGVs, the AGVs must be able to model the workers’ behavior and plan their trajectories..."
 date: 2024-10-30
 venue: '2024 33rd IEEE International Conference on Robot and Human Interactive Communication (ROMAN)'
-slidesurl: 'http://shreyasb032.github.io/files/identifying-worker-motion-ROMAN-slides.pdf'
-paperurl: 'http://shreyasb032.github.io/files/identifying-worker-motion-ROMAN.pdf'
+slidesurl: 'https://shreyasb032.github.io/files/identifying-worker-motion-ROMAN-slides.pdf'
+paperurl: 'https://shreyasb032.github.io/files/identifying-worker-motion-ROMAN.pdf'
 citation: 'S. Yang et al., "Identifying Worker Motion Through a Manufacturing Plant: A Finite Automaton Model," 2024 33rd IEEE International Conference on Robot and Human Interactive Communication (ROMAN), Pasadena, CA, USA, 2024, pp. 1970-1977, doi: 10.1109/RO-MAN60168.2024.10731360.'
 ---
 

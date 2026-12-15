@@ -4,7 +4,7 @@ collection: talks
 type: "Talk"
 permalink: /talks/dissertation-defense
 venue: "University of Michigan"
-slidesurl: 'http://shreyasb032.github.io/files/dissertation-slides.pdf'
+slidesurl: 'https://shreyasb032.github.io/files/dissertation-slides.pdf'
 date: 2025-11-19
 location: "Ann Arbor, MI (virtual)"
 ---

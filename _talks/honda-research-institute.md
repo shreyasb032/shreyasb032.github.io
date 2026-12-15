@@ -4,7 +4,7 @@ collection: talks
 type: "Talk"
 permalink: /talks/honda-research-institute-PC-seminar
 venue: "Honda Research Institute, San Jose, CA"
-slidesurl: 'http://shreyasb032.github.io/files/honda-research-institute-PC-seminar.pdf'
+slidesurl: 'https://shreyasb032.github.io/files/honda-research-institute-PC-seminar.pdf'
 date: 2024-08-22
 location: "San Jose, CA"
 ---

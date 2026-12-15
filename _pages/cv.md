@@ -11,15 +11,20 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Industrial and Operations Engineering, University of Michigan, 2025 (expected)
+* Ph.D in Industrial and Operations Engineering, University of Michigan, 2025
 * M.S. in Robotics, University of Michigan, 2021
 * B.S. in Mechanical Engineering, Indian Institute of Technology, Bombay, 2019
 
 Work experience
 ======
+* Jan 2026 – Present: Machine Learning Engineer (Motion Prediction)
+  * Motional (Remote — Newark, DE)
+  * Focus on predicting the motion of surrounding road actors (vehicles, cyclists, pedestrians) alongside autonomous vehicles.
+  * Integrated traffic cones, construction zone signs, and generic road obstacles into the motion prediction model.
+  * Designed a scalable metric to mine agent–obstacle interactions from fleet logs, expanding the obstacle-interaction dataset by 10x and improving displacement error by up to 6% and cross-track error by up to 15% around obstacles.
 * Summer 2024: Research Intern
   * Honda Research Institute
-  * Duties includes: Inverting the Social Navigation Problem - generating trajectories for mobile robots that optimally nudge human trajectories in desired directions
+  * Duties included: Inverting the Social Navigation Problem - generating trajectories for mobile robots that optimally nudge human trajectories in desired directions
   * Supervisor: [Kumar Akash](https://www.linkedin.com/in/kumar-akash/)
 
 <!-- * Fall 2015: Research Assistant
@@ -34,10 +39,14 @@ Work experience
   
 Skills
 ======
+* Machine Learning & Data Mining
+  * Trajectory / Motion Prediction
+  * Scalable Fleet-Log Data Mining & Metric Design
+  * Experimentation & Offline Evaluation
 * Python
-  * Numpy
+  * NumPy
   * Pandas
-  * Pytorch
+  * PyTorch
   * Matplotlib
   * Seaborn
 * Unreal Engine

@@ -8,7 +8,7 @@ collection: projects
 
 <img src='/images/I-ORCA-example.gif'>
 
-In this project, we want to answer the question - "How can we design trajectories for mobile robots that optimally nudge some human around them in desired directions while minimally affecting other humans in the surroundings?". We try to invert the popular Optimal Reciprocal Collision Avoidance [(ORCA)](https://gamma.cs.unc.edu/ORCA/) algorithm to achieve this. The figure below represents the I-ORCA algorithm geometrically. It uses the Reciproval Velocity Obstacles (RVOs) for 2D circular agents to geometrically compute velocities for the robot that nudge the human in the desired direction by leveraging their collision avoidance behavior.
+In this project, we want to answer the question - "How can we design trajectories for mobile robots that optimally nudge some human around them in desired directions while minimally affecting other humans in the surroundings?". We try to invert the popular Optimal Reciprocal Collision Avoidance [(ORCA)](https://gamma.cs.unc.edu/ORCA/) algorithm to achieve this. The figure below represents the I-ORCA algorithm geometrically. It uses the Reciprocal Velocity Obstacles (RVOs) for 2D circular agents to geometrically compute velocities for the robot that nudge the human in the desired direction by leveraging their collision avoidance behavior.
 
 <img src = '/images/i-orca-geometrically.png'>
 
@@ -22,4 +22,4 @@ Below are the formal definitions of the algorithms we developed.
 
 <img src = '/images/i-orca-algs.png'>
 
-All work was done during my summer internship at the [Honda Research Institute](https://usa.honda-ri.com/) in 2025. Github repository is available at [https://github.com/shreyasb032/i_orca](https://github.com/shreyasb032/i_orca)
+All work was done during my summer internship at the [Honda Research Institute](https://usa.honda-ri.com/) in 2024. GitHub repository is available at [https://github.com/shreyasb032/i_orca](https://github.com/shreyasb032/i_orca)

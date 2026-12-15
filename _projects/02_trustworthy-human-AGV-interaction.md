@@ -18,12 +18,13 @@ The participants in our study are able to freely walk around in the environment 
 
 <img src='/images/VR-equipment.png'>
 
-This project has led to 1 peer-reviewed conference proceedings.
+This project has led to 1 journal article and 2 peer-reviewed conference proceedings.
 
-We are currently working on developing a Temporal Fusion Transformer (TFT) based trajectory prediction model that leverages the state-of-the-art diffusion models to generate future positions of the workers in the next 4 seconds. Using these predicted positions, the AGVs can then modify their own behavior (e.g. slow down, indicate it's intent using eHMIs, move around, etc.). At the current stage of the project, our model only predicts the future trajectory of one agent. We are currently working towards extending this to multi-agent scenarios with explicit inter-agent interaction modeling. We will pre-train this model using open-source datasets and then fine-tune using some simulated data. Towards that, we will also be developing a multi-agent simulator in Unreal Engine using behavior trees.
+Building on the Finite Automaton Model (FAM) and the VR shop-floor dataset, we developed **FlowPed**, a real-time pedestrian trajectory prediction framework tailored to manufacturing plants. FlowPed fuses training-time plant priors (including FAM motion states and shop-floor geometry), learns discrete latent actions via a VQ-VAE, and forecasts future trajectories using an Elucidated Diffusion Model (EDM) implemented as a Diffusion Transformer (DiT) with few-step Karras sampling—achieving real-time inference on AGV-class hardware so AGVs can proactively adapt their speed, paths, and eHMI signals around workers.
 
 
 ### Selected Publications
 
-- [Identifying Worker Motion Through a Manufacturing Plant: A Finite Automaton Model](https://ieeexplore.ieee.org/abstract/document/10731360), *IEEE International Conference on Human-Robot Interactive Communication (RO-MAN)*, 2025
-- [Interactions Between Workers and Automated Guided Vehicles: Impact of eHMI Design](https://journals.sagepub.com/doi/abs/10.1177/10711813251372529), *Proceedings of the Human Factors and Ergonomics Society Annual Meeting, 69(1), 1166-1172*
+- [FlowPed: Proprioceptive State Fusion and Efficient Diffusion for Pedestrian Trajectory Prediction in Manufacturing Plants](https://doi.org/10.1109/LRA.2026.3701124), *IEEE Robotics and Automation Letters*, vol. 11, no. 7, pp. 8888–8895, 2026
+- [Interactions Between Workers and Automated Guided Vehicles: Impact of eHMI Design](https://journals.sagepub.com/doi/abs/10.1177/10711813251372529), *Proceedings of the Human Factors and Ergonomics Society Annual Meeting, 69(1), 1166-1172*, 2025
+- [Identifying Worker Motion Through a Manufacturing Plant: A Finite Automaton Model](https://ieeexplore.ieee.org/abstract/document/10731360), *IEEE International Conference on Human-Robot Interactive Communication (RO-MAN)*, 2024

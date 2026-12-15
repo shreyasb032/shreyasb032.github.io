@@ -4,4 +4,12 @@ excerpt: "In this project, we analyzed the Venmo app from the perspective of cog
 collection: projects
 ---
 
-Coming soon...
+# Redesigning Venmo from a Cognitive Ergonomics Perspective
+
+For the **IOE 536 (Cognitive Ergonomics)** course project, our team evaluated the Venmo mobile app to identify usability issues, inconsistent interface cues, and sources of cognitive friction.
+
+<img src='/images/Venmo-Redesign.png'>
+
+Based on cognitive ergonomics principles, we proposed targeted UI redesigns—most notably streamlining the payment flow and removing unnecessary social-feed clutter—to reduce user errors and improve clarity.
+
+- [Download Presentation (PDF)](/files/redesigning-venmo-interface.pdf)

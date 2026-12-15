@@ -7,22 +7,23 @@ redirect_from:
   - /about.html
 ---
 
-I earned my PhD at the [Industrial and Operations Engineering Department](https://ioe.engin.umich.edu/){:target="_blank"} Department at the University of Michigan. During my PhD, I was a member of the Interaction and Collaboration Research Lab [(ICRL)](https://icrl.engin.umich.edu/){:target="_blank"}.
+I am a Machine Learning Engineer on the Motion Prediction team at [Motional](https://motional.com/){:target="_blank"}, where I focus on predicting the behavior of surrounding road actors (vehicles, cyclists, and pedestrians) alongside autonomous vehicles. Previously, I earned my Ph.D. in the [Industrial and Operations Engineering Department](https://ioe.engin.umich.edu/){:target="_blank"} at the University of Michigan, where I was a member of the Interaction and Collaboration Research Lab [(ICRL)](https://icrl.engin.umich.edu/){:target="_blank"}.
 
-My research centers on understanding and modeling human trust dynamics, predicting behavior as a function of trust, and designing robot interaction strategies that foster trust within human-robot teams. This work lies at the intersection of human factors and optimization—the two core pillars of Industrial Engineering.
+### Current Work & Research Focus
 
-Please explore the tabs above to learn more about my research, including publications, presentations, projects, and my curriculum vitae.
+At Motional, my work spans large-scale fleet data mining, machine learning, and experimentation for autonomous vehicle motion prediction. Most recently, I integrated traffic cones, construction zone signs, and generic road obstacles into our prediction model by designing a scalable metric to mine agent–obstacle interactions across fleet logs—expanding the interaction dataset by 10x and improving prediction accuracy around obstacles by up to 6% in displacement error and up to 15% in cross-track error.
 
-<!-- **Research Interests:** Human-Robot Interaction, Human Behavior Modeling, Trust in HRI\ -->
-### Career Interests
+My doctoral research centered on understanding and modeling human trust dynamics, predicting human behavior as a function of trust, and designing robot interaction strategies that foster effective human-robot collaboration—bridging human factors and mathematical optimization.
 
-I am eager to explore industry opportunities where I can apply my expertise in robotics, human-robot interaction, and software development to drive innovative solutions.
-<!-- **Technical Skills:** Python, C++, Unreal Engine, Behavior Modeling, Mathematical Optimization, ROS2 -->
+Please explore the tabs above to learn more about my publications, presentations, projects, and curriculum vitae.
 
 ### Technical Skills
 
-I specialize in tools and methodologies for human-robot interaction and system optimization:
+I specialize in machine learning, data mining, experimentation, and simulation tools for robotics and autonomous vehicles:
 
+- **Machine Learning**: Deep learning, behavior/trajectory prediction, and model development
+- **Data Mining**: Scalable fleet-log event mining and metric design for dataset curation
+- **Experimentation**: Offline evaluation, ablation studies, and human-subject experimentation
 - <img src="/images/logos/python-logo.png" alt="Python icon" width="20"> **Python**: Machine learning and data analysis
 - <img src="/images/logos/cpp-logo.png" alt="C++ icon" width="20"> **C++**: Programming for real-time applications
 - <img src="/images/logos/unreal-engine.png" alt="Unreal Engine icon" width="20"> **Unreal Engine**: Advanced simulation environments

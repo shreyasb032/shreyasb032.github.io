@@ -4,4 +4,17 @@ excerpt: "As a part of this course project, we used deep reinforcement learning 
 collection: projects
 ---
 
-Coming soon...
+# Solving Wordle Using Deep Reinforcement Learning
+
+As part of the **EECS 545 (Machine Learning)** course project, our team applied the Advantage Actor-Critic (A2C) deep reinforcement learning algorithm to solve the 5-letter word game Wordle within six guesses.
+
+<img src='/images/Wordle.png'>
+
+We implemented and compared two model formulations:
+- **Word-level model:** selects guesses from a candidate dictionary of words based on tile feedback.
+- **Character-level model:** constructs guesses one character at a time without access to a predefined word dictionary.
+
+Through experiments across word lengths, we analyzed the tradeoffs, sample efficiency, and limitations of A2C for combinatorial word-guessing games.
+
+- [Download Report (PDF)](/files/solving-wordle-using-RL.pdf)
+- [Download Poster (PDF)](/files/solving-wordle-using-RL-poster.pdf)

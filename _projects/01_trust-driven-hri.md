@@ -25,5 +25,5 @@ This project has led to 1 journal publication, 1 peer-reviewed conference procee
 ### Selected Publications
 
 - [Clustering trust dynamics in a human-robot sequential decision-making task](https://ieeexplore.ieee.org/abstract/document/9816108), *IEEE Robotics and Automation Letters*, 2022
-- [Evaluating the impact of personalized value alignment in human-robot interaction: Insights into trust and team performance outcomes](https://dl.acm.org/doi/abs/10.1145/3610977.3634921), *IEEE/ACM International Conference on Human-Robot Interaction (HRI)*, 2025
-- [Value alignment and trust in human-robot interaction: Insights from simulation and user study](link.springer.com/chapter/10.1007/978-3-031-66656-8_3), in *Discovering the Frontiers of Human-Robot Interaction*, Springer, Cham, 2024
+- [Evaluating the impact of personalized value alignment in human-robot interaction: Insights into trust and team performance outcomes](https://dl.acm.org/doi/abs/10.1145/3610977.3634921), *IEEE/ACM International Conference on Human-Robot Interaction (HRI)*, 2024
+- [Value alignment and trust in human-robot interaction: Insights from simulation and user study](https://link.springer.com/chapter/10.1007/978-3-031-66656-8_3), in *Discovering the Frontiers of Human-Robot Interaction*, Springer, Cham, 2024
