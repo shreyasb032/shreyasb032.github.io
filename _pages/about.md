@@ -30,8 +30,8 @@ I specialize in machine learning, data mining, experimentation, and simulation t
 - **Machine Learning**: Deep learning, behavior/trajectory prediction, and model development
 - **Data Mining**: Scalable fleet-log event mining and metric design for dataset curation
 - **Experimentation**: Offline evaluation, ablation studies, and human-subject experimentation
-- <img src="/images/logos/python-logo.png" alt="Python icon" width="20"> **Python**: Machine learning and data analysis
-- <img src="/images/logos/cpp-logo.png" alt="C++ icon" width="20"> **C++**: Programming for real-time applications
-- <img src="/images/logos/unreal-engine.png" alt="Unreal Engine icon" width="20"> **Unreal Engine**: Advanced simulation environments
-- <img src="/images/logos/mathematical.png" alt="Optimization icon" width="20"> **Optimization**: Mathematical optimization
-- <img src="/images/logos/robot.png" alt="ROS2 icon" width="20"> **ROS2**: Robot Operating System for robotic integration
+- <img src="/images/logos/python-logo.png" class="skill-icon" alt=""> **Python**: Machine learning and data analysis
+- <img src="/images/logos/cpp-logo.png" class="skill-icon" alt=""> **C++**: Programming for real-time applications
+- <img src="/images/logos/unreal-engine.png" class="skill-icon" alt=""> **Unreal Engine**: Advanced simulation environments
+- <img src="/images/logos/mathematical.png" class="skill-icon" alt=""> **Optimization**: Mathematical optimization
+- <img src="/images/logos/robot.png" class="skill-icon" alt=""> **ROS2**: Robot Operating System for robotic integration

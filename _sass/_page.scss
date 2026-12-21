@@ -100,6 +100,13 @@
     font-size: $type-size-6;
   }
 
+  /* icons in the home page skills list */
+  .skill-icon {
+    width: 20px;
+    margin-right: 0.25em;
+    vertical-align: middle;
+  }
+
   /* blockquote citations */
   blockquote + .small {
     margin-top: -1.5em;
