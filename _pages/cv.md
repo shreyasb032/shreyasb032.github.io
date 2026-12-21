@@ -27,16 +27,6 @@ Work experience
   * Duties included: Inverting the Social Navigation Problem - generating trajectories for mobile robots that optimally nudge human trajectories in desired directions
   * Supervisor: [Kumar Akash](https://www.linkedin.com/in/kumar-akash/)
 
-<!-- * Fall 2015: Research Assistant
-  * Github University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * Github University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git -->
-  
 Skills
 ======
 * Machine Learning & Data Mining
@@ -70,13 +60,3 @@ Talks
   <ul>{% for post in site.talks reversed %}
     {% include archive-single-talk-cv.html  %}
   {% endfor %}</ul>
-  
-<!-- Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams -->
