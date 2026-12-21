@@ -135,13 +135,17 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Open Graph/Twitter default site image
+og_image                 : "profile.jpg" # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
   type                   : # Person or Organization (defaults to Person)
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
+    - "https://www.linkedin.com/in/shreyasb032"
+    - "https://github.com/shreyasb032"
+    - "https://scholar.google.com/citations?user=_Vy0npcAAAAJ"
+    - "https://orcid.org/0000-0001-6052-3178"
 
 
 # Analytics
